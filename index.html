@@ -1,0 +1,188 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AWeber</title>
+</head>
+<style>
+    body {
+        margin: 0;
+        padding: 0;
+        font-family: sans-serif;
+    }
+
+    .navbar {
+        margin: 10px 110px;
+        display: flex;
+        justify-content: space-between;
+    }
+
+    ul {
+        display: flex;
+        justify-content: space-between;
+    }
+
+    .navbar li {
+        list-style: none;
+        margin-left: 50px;
+    }
+
+    .hero {
+        display: flex;
+    }
+
+    .hero img {
+        margin-top: 10px;
+        width: 35px;
+        height: 35px;
+    }
+
+    .hero h1 {
+        font-size: 25px;
+    }
+
+    .hero2 {
+        display: flex;
+        align-items: center;
+        gap: 4px;
+        margin-left: 30px;
+    }
+
+    .hero2 li {
+        list-style: none;
+        font-size: 15px;
+        margin-left: 0;
+        cursor: pointer;
+    }
+
+    .hero2 img {
+        width: 20px;
+        height: auto;
+        cursor: pointer;
+    }
+
+    .home {
+        background-color: rgb(240, 250, 254);
+        display: flex;
+        justify-content: space-between;
+    }
+
+    .home-left {
+        margin: 40px 110px;
+    }
+
+    .home-left h1 {
+        line-height: 45px;
+    }
+
+    .home-left p {
+        line-height: 22px;
+    }
+
+    .home-left span {
+        background: linear-gradient(to bottom,
+                transparent 30%,
+                #89f1d5 50%,
+                #56a6ec 100%);
+    }
+
+    .home-left button {
+        margin-top: 20px;
+        width: 104%;
+        height: 40px;
+        background-color: orange;
+        border: none;
+        font-weight: bold;
+    }
+
+    form .Name {
+        display: flex;
+        justify-content: space-around;
+    }
+
+    .input-container {
+        position: relative;
+        margin-bottom: 20px;
+    }
+
+    .input-container input {
+        width: 100%;
+        height: 30px;
+        padding: 12px 10px;
+        font-size: 16px;
+        border: 1px solid #ccc;
+        border-radius: 4px;
+        outline: none;
+    }
+
+    .input-container label {
+        position: absolute;
+        left: 10px;
+        top: 3px;
+        color: #999;
+        pointer-events: none;
+        transition: 0.2s ease all;
+        background: white;
+        padding: 0 4px;
+    }
+
+    .home-right img {
+        margin: 40px 110px;
+        width: 560px;
+        height: 570px;
+    }
+</style>
+
+<body>
+    <div class="navbar">
+        <div class="hero">
+            <img src="logo.png" alt="logo">
+            <h1>AWeber</h1>
+        </div>
+        <nav>
+            <ul>
+                <li>Feature</li>
+                <li>Pricing</li>
+                <li>Blog</li>
+                <li>My account</li>
+                <div class="hero2">
+                    <img src="meanu.png" alt="">
+                    <li>Menu</li>
+                </div>
+            </ul>
+
+        </nav>
+    </div>
+    <div class="home">
+        <div class="home-left">
+            <h1><span>Get more YouTube <br>Views</span> without the <br>extra work</h1>
+            <p>Automatically have emails sent to your<br>audience the moment you publish a new<br>video, without adding
+                another task to your to-<br>do list</p>
+            <form>
+                <div class="Name">
+                    <div class="input-container">
+                        <input type="text" id="first-name" placeholder=" " required>
+                        <label for="first-name">First Name</label>
+                    </div>
+
+                    <div class="input-container" style="margin-left: 40px;">
+                        <input type="text" id="last-name" placeholder=" " required>
+                        <label for="last-name">Last Name</label>
+                    </div>
+                </div>
+                <div class="input-container">
+                    <input type="email" id="email" placeholder=" " required>
+                    <label for="email">Email</label>
+                </div>
+            </form>
+            <button>Get started for free </button>
+        </div>
+        <div class="home-right">
+            <img src="Section.jpeg" alt="">
+        </div>
+    </div>
+</body>
+
+</html>
